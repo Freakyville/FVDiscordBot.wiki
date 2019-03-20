@@ -10,18 +10,3 @@ Der bliver automatisk tilføjet til beskeden hvem der sender den, og hvilket rum
 **Et eksempel:** _!ticket Der er en dupebug på skyblock, se denne ticket for mere info_
 
 
-## Casino Commands
-### !balance
-### !baltop
-### !blackjack
-### !coinflip
-### !crime
-### !deposit
-### !eco
-### !help
-### !opret
-### !rob
-### !roulette
-### !slotMachine
-### !withdraw
-### !work
