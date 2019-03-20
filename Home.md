@@ -15,6 +15,7 @@ Disse commands kan kun bruges i #📧support-ticket
 Verificere sig på Discord via ens kode fra hubben
 ### !clearChat
 ### !mute
+**!mute <@person> <tid>**
 Mute en person, så de ikke kan skrive beskeder på Discorden
 Denne command skal bruges med eftertanke, og er man i tvivl, så hellere spørg en admin om det er passende at mute
 Dette er **IKKE** ment som en straf hvis folk er færdige med at spamme etc, men for at stoppe dem der er igang
@@ -23,6 +24,7 @@ Viser hvor mange der er online på discorden. Skriver man en rank bagefter, tjek
 ### !reclaim
 ### !restart
 ### !tempban
+**!tempban <@person> <tid>**
 ### !ticket
 
 ## Help Commands
