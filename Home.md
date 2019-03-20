@@ -10,18 +10,6 @@ Der bliver automatisk tilføjet til beskeden hvem der sender den, og hvilket rum
 **Et eksempel:** _!ticket Der er en dupebug på skyblock, se denne ticket for mere info_
 
 
-## Donator Channel Commands
-### !opret
-### !invite
-### !åben
-### !luk
-### !rename
-### !kick
-### !promote
-### !demote
-### !save
-### !load
-
 ## Casino Commands
 ### !balance
 ### !baltop
