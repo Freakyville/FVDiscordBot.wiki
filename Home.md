@@ -50,29 +50,29 @@ _Viser info omkring hjælp_
 _Viser info ang. support mail / køb fra buycraft_
 
 ## Donator Channel Commands
-* !opret
-* !invite
-* !åben
-* !luk
-* !rename
-* !kick
-* !promote
-* !demote
-* !save
-* !load
+### !opret
+### !invite
+### !åben
+### !luk
+### !rename
+### !kick
+### !promote
+### !demote
+### !save
+### !load
 
 ## Casino Commands
-* !balance
-* !baltop
-* !blackjack
-* !coinflip
-* !crime
-* !deposit
-* !eco
-* !help
-* !opret
-* !rob
-* !roulette
-* !slotMachine
-* !withdraw
-* !work
+### !balance
+### !baltop
+### !blackjack
+### !coinflip
+### !crime
+### !deposit
+### !eco
+### !help
+### !opret
+### !rob
+### !roulette
+### !slotMachine
+### !withdraw
+### !work
