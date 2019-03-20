@@ -12,7 +12,7 @@ Der bliver automatisk tilføjet til beskeden hvem der sender den, og hvilket rum
 
 ## Andre Commands
 | Default Commands | Casino Commands | Donator Channel Commands | Help Commands |
-| --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: |
 | [!claim](https://github.com/Freakyville/FVDiscordBot/wiki/Default-commands#claim) | [!balance](https://github.com/Freakyville/FVDiscordBot/wiki/Casino-Commands#balance) | [!opret](https://github.com/Freakyville/FVDiscordBot/wiki/Donator-Channel-Commands#opret) | [?unban](https://github.com/Freakyville/FVDiscordBot/wiki/Help-Commands#unban) |
 | [!clearChat](https://github.com/Freakyville/FVDiscordBot/wiki/Default-commands#ClearChat) | [!baltop](https://github.com/Freakyville/FVDiscordBot/wiki/Casino-Commands#baltop) | [!invite](https://github.com/Freakyville/FVDiscordBot/wiki/Donator-Channel-Commands#invite) | [?anmeld](https://github.com/Freakyville/FVDiscordBot/wiki/Help-Commands#anmeld) |
 | [!mute](https://github.com/Freakyville/FVDiscordBot/wiki/Default-commands#mute) | [!blackjack](https://github.com/Freakyville/FVDiscordBot/wiki/Casino-Commands#blackjack) | [!åben](https://github.com/Freakyville/FVDiscordBot/wiki/Donator-Channel-Commands#åben) | [?ip](https://github.com/Freakyville/FVDiscordBot/wiki/Help-Commands#ip) |
