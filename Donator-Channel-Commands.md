@@ -32,6 +32,9 @@ Disse commands kan kun bruges i #📝opret-kanal
 ### !unban
 
 ***
+### !info
+
+***
 ### !save
 
 ***
