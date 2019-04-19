@@ -7,6 +7,7 @@ Se hvor mange penge man har. Både på sig, i banken og totalt.
 For at se en anden persons penge, kan personens navn skrives bagved
 
 _Brug: !balance [person]_
+
 _Aliases: !bal, !money_
 ***
 ### !baltop
@@ -21,6 +22,7 @@ Den der har det tal tættest på 21 vinder.
 Går man over 21 har man automatisk tabt.
 
 _Brug: !blackjack <beløb>_
+
 _Aliases: !bj, !21_
 ***
 ### !coinflip
@@ -36,6 +38,7 @@ Indsæt penge ind i banken.
 Penge i banken kan ikke røves af andre, i modsætning til de penge man har på sig.
 
 _Brug: !deposit <beløb>_
+
 _Aliases: !dep, !indsæt, !ind_
 ***
 ### !eco
@@ -47,6 +50,7 @@ _Brug: !eco <give/take> <@person> <beløb>_
 Viser alle casino commands
 
 _Brug: !help_
+
 _Aliases: !hjælp, !commands, !command_
 ***
 ### !opret
@@ -65,6 +69,7 @@ Røv en stor del af de penge en anden person har på sig.
 Pas på politiet, hvis de opdager dig, kan du få en stor både
 
 _Brug: !rob <person>_
+
 _Aliases: !røv_
 ***
 ### !roulette
@@ -75,6 +80,7 @@ _Kommer snart_
 Spil på den enarmede tyveknægt, og vind op til 10x igen!
 
 _Brug: !slotMachine <beløb>_
+
 _Aliases: !sm_
 ***
 ### !stenSaksPapir
@@ -82,6 +88,7 @@ Spil Sten Saks Papir mod botten.
 Dette spil giver dig bedst chance for at vinde, med 50% chance for gevinst.
 
 _Brug: !stenSaksPapir <beløb>_
+
 _Aliases: !ssp_
 ***
 ### !withdraw
@@ -90,6 +97,7 @@ For at bruge pengene i casinoet skal du have dem på dig.
 Pas på folk ikke røver dem, når du hæver.
 
 _Brug: !withdraw<beløb>_
+
 _Aliases: !hæv, !ud_
 
 ***
