@@ -29,6 +29,9 @@ Disse commands kan kun bruges i #🎲casino
 ### !opret
 
 ***
+### !pay
+
+***
 ### !rob
 
 ***
@@ -36,6 +39,9 @@ Disse commands kan kun bruges i #🎲casino
 
 ***
 ### !slotMachine
+
+***
+### !stenSaksPapir
 
 ***
 ### !withdraw
