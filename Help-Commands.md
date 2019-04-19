@@ -27,3 +27,15 @@ _Viser info omkring hjælp_
 ***
 ### **?support**
 _Viser info ang. support mail / køb fra buycraft_
+
+***
+### **?snak**
+_Fortæller at de ikke kan snakke med en staff_
+
+***
+### **?ticket**
+_Fortæller at de skal oprette en ticket_
+
+***
+### **?uddyb**
+_Beder dem om at uddybe sin forklaring_
