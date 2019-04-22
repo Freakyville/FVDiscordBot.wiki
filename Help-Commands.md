@@ -1,8 +1,9 @@
 ## Help Commands
-Disse beskeder er et autosvar som man kan få botten til at sende.
-De kan svare på de mest basale spørgsmål, som ofte bliver stillet
-Hvis i vil teste dem, kan i evt. oprette en ticket, som i kan slette når i er færdige
+Disse beskeder er et autosvar som man kan få botten til at sende.  
+De kan svare på de mest basale spørgsmål, som ofte bliver stillet.  
+Hvis i vil teste dem, kan i evt. oprette en ticket, som i kan slette når i er færdige.  
 Kan bruges over alt
+
 
 ***
 ### **?unban**
