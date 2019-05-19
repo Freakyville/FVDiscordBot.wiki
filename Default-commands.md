@@ -8,12 +8,6 @@ Disse commands kan kun bruges i #📧support-ticket
 Verificere sig på Discord via ens kode fra hubben.
 
 ***
-### !clearChat
-*!clearchat [#kanal] [@person] [tid]*
-
-Sletter alle beskeder i det specificerede rum, fra den specificerede person, som er sendt inden for den specificerede tid.
-
-***
 ### !mute
 *!mute [@person] [tid]*
 
@@ -29,11 +23,8 @@ Viser hvor mange der er online på discorden. Skriver man en rank bagefter, tjek
 
 ***
 ### !reclaim
-Giver udvalgte folk deres rank tilbage.
-
-***
-### !restart
-Genstarter botten
+Opdatere ens ranks.
+Bruges i forbindelse med man har haft forladt discorden.
 
 ***
 ### !ticket
