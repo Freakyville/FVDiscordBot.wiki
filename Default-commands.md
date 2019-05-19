@@ -17,9 +17,10 @@ Sletter alle beskeder i det specificerede rum, fra den specificerede person, som
 ### !mute
 *!mute [@person] [tid]*
 
-Mute en person, så de ikke kan skrive beskeder på Discorden
-Denne command skal bruges med eftertanke, og er man i tvivl, så hellere spørg en admin om det er passende at mute
-Dette er **IKKE** ment som en straf hvis folk er færdige med at spamme etc, men for at stoppe dem der er igang
+Mute en person, så de ikke kan skrive beskeder på Discorden. Dette er gældende for alle rum.
+Derfor skal denne command skal bruges med eftertanke, og er man i tvivl, så hellere spørg en admin om det er passende at mute.
+Dette er **IKKE** ment som en straf hvis folk er færdige med at spamme, men for at stoppe dem der er igang.
+Nye mutes vil overskride allerede eksisterende mutes (Ligesom på serveren).
 
 _Eksempel: !mute @aNdIrEas 1h_  
 ***
