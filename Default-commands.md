@@ -21,6 +21,7 @@ Mute en person, så de ikke kan skrive beskeder på Discorden
 Denne command skal bruges med eftertanke, og er man i tvivl, så hellere spørg en admin om det er passende at mute
 Dette er **IKKE** ment som en straf hvis folk er færdige med at spamme etc, men for at stoppe dem der er igang
 
+_Eksempel: !mute @aNdIrEas 1h_  
 ***
 ### !online
 Viser hvor mange der er online på discorden. Skriver man en rank bagefter, tjekker man også den rank
@@ -32,12 +33,6 @@ Giver udvalgte folk deres rank tilbage.
 ***
 ### !restart
 Genstarter botten
-
-***
-### !tempban
-*!tempban [@person] [tid]*
-
-Banner personen i det specificerede tidsrum
 
 ***
 ### !ticket
