@@ -40,3 +40,7 @@ _Fortæller at de skal oprette en ticket_
 ***
 ### **?uddyb**
 _Beder dem om at uddybe sin forklaring_
+
+***
+### **?version**
+_Viser alle servers anbefalede version_
