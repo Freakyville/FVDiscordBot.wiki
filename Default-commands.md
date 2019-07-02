@@ -38,5 +38,6 @@ Vælger man at tagge en person til sidst, vil ticketen blive oprettet fra den pe
 *!forslag [dit forslag]*
 
 Opretter et forslag som medlemmer kan stemme på.
+
 Admins kan acceptere et forslag ved at reacte med `:thumbsup:`, eller afvise ved at reagere med `:thumbsdown:`
 Alternativt kan der gives en grund når man acceptere / afviser via !accept / !deny, som skal bruges i forslags rummet.
