@@ -1,5 +1,5 @@
 ## Default commands
-Disse commands kan kun bruges i #📧support-ticket 
+Disse commands kan kun bruges i #📧support-ticket, med mindre andet er skrevet 
 
 ***
 ### !claim
